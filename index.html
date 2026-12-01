@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--Set the browser tab titlt-->
+    <title>Foundly</title>
+ <!--Link CSS stylsheet-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--Link is file-->
+  
+   <!-- Main Dashboard Container-->
+    <div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+ 
+        <div class="logo">
+            <h2>Foundly.</h2>
+        </div>
+
+        <nav>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">Explore Items</a>
+            <a href="#">My Reports</a>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <h1>Dashboard</h1>
+            <p>Welcome back!</p>
+        </header>
+        <section class="stats">
+
+            <!--Total items Card-->
+    <div class="stat-card">
+        <div class="stat-info">
+            <p>Total Items</p>
+            <h2>120</h2>
+        </div>
+        <div class="stat-icon">📦</div>
+    </div>
+   <!--Lost items Card-->
+    <div class="stat-card">
+        <div class="stat-info">
+            <p>Lost Items</p>
+            <h2>45</h2>
+        </div>
+        <div class="stat-icon">🔍</div>
+    </div>
+<!--Found items Card-->
+    <div class="stat-card">
+        <div class="stat-info">
+            <p>Found Items</p>
+            <h2>60</h2>
+        </div>
+        <div class="stat-icon">🎒</div>
+    </div>
+<!--Resolved items Card-->
+    <div class="stat-card">
+        <div class="stat-info">
+            <p>Resolved</p>
+            <h2>15</h2>
+        </div>
+        <div class="stat-icon">✓</div>
+    </div>
+
+</section>
+<section class="recent-items">
+<!--Section Header-->
+    <div class="section-header">
+        <div>
+            <h2>Recent Items</h2>
+            <p>Latest items reported on Foundly</p>
+        </div>
+<!--Liink to view all-->
+        <a href="#">View All</a>
+    </div>
+<!--Items table-->
+    <div class="items-table">
+<!--Table column headers-->
+        <div class="table-header">
+            <span>Item Name</span>
+            <span>Category</span>
+            <span>Type</span>
+            <span>Status</span>
+        </div>
+<!--First item-->
+        <div class="table-row">
+            <span>Black Wallet</span>
+            <span>Accessories</span>
+            <span>Lost</span>
+            <span class="status pending">Pending</span>
+        </div>
+<!--Second item-->
+        <div class="table-row">
+            <span>AirPods Case</span>
+            <span>Electronics</span>
+            <span>Found</span>
+            <span class="status resolved">Resolved</span>
+        </div>
+<!--Third item-->
+        <div class="table-row">
+            <span>Student ID</span>
+            <span>Documents</span>
+            <span>Lost</span>
+            <span class="status pending">Pending</span>
+        </div>
+
+    </div>
+
+</section>
+<!--Recent Activity-->
+<section class="recent-activity">
+
+    <div class="section-header">
+        <div>
+            <h2>Recent Activity</h2>
+            <p>Latest updates from Foundly</p>
+        </div>
+    </div>
+<!--Activity list-->
+    <div class="activity-list">
+<!--First avtivity-->
+        <div class="activity-item">
+            <div class="activity-icon lost">!</div>
+            <div class="activity-details">
+                <h4>New Lost Item Reported</h4>
+                <p>Black Wallet was reported as lost</p>
+                <span>10 minutes ago</span>
+            </div>
+        </div>
+<!--Secont activity-->
+        <div class="activity-item">
+            <div class="activity-icon found">✓</div>
+            <div class="activity-details">
+                <h4>New Found Item Reported</h4>
+                <p>AirPods Case was reported as found</p>
+                <span>1 hour ago</span>
+            </div>
+        </div>
+<!--Third activity-->
+        <div class="activity-item">
+            <div class="activity-icon resolved">✓</div>
+            <div class="activity-details">
+                <h4>Item Resolved</h4>
+                <p>Student ID status was updated</p>
+                <span>3 hours ago</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!--Manage items-->
+<!--Admin Section-->
+<section class="manage-items">
+<!--MANAGE ITEMS HEADER-->
+    <div class="section-header">
+        <div>
+            <h2>Manage Items</h2>
+            <p>Manage all reported items</p>
+        </div>
+<!--Add new item-->
+        <button class="add-item-btn">+ Add New Item</button>
+    </div>
+<!--Search and filter controls-->
+    <div class="manage-controls">
+<!-- Search items by name-->
+        <input type="text" id="item-search" placeholder="Search items...">
+<!--Filter items by type-->
+        <select>
+            <option>All Items</option>
+            <option>Lost Items</option>
+            <option>Found Items</option>
+        </select>
+<!--Filter items by status-->
+        <select>
+            <option>All Status</option>
+            <option>Pending</option>
+            <option>Resolved</option>
+        </select>
+
+    </div>
+<!-- Manage Items Table -->
+<div class="manage-table-wrapper">
+
+    <table class="manage-table">
+
+        <thead>
+            <tr>
+                <th>Item Name</th>
+                <th>Category</th>
+                <th>Type</th>
+                <th>Date Added</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Black Wallet</td>
+                <td>Accessories</td>
+                <td>Lost</td>
+                <td>Nov 20, 2026</td>
+                <td><span class="status pending">Pending</span></td>
+                <td>
+                    <button class="edit-btn">Edit</button>
+                    <button class="delete-btn">Delete</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>AirPods Case</td>
+                <td>Electronics</td>
+                <td>Found</td>
+                <td>Nov 22, 2026</td>
+                <td><span class="status resolved">Resolved</span></td>
+                <td>
+                    <button class="edit-btn">Edit</button>
+                    <button class="delete-btn">Delete</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Student ID</td>
+                <td>Documents</td>
+                <td>Lost</td>
+                <td>Nov 25, 2026</td>
+                <td><span class="status pending">Pending</span></td>
+                <td>
+                    <button class="edit-btn">Edit</button>
+                    <button class="delete-btn">Delete</button>
+                </td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+</section>
+    </main>
+
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
