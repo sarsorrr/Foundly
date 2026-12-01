@@ -1,0 +1,40 @@
+:root {                     /* عملت دي هنا عشان مجرد انده على اللون علاطول مش كل شوية اكتبه*/
+    --ice-blue: #EFF6FF;
+    --pale-blue: #DBEAFE;
+    --blue: #3B82F6;
+    --deep-blue: #1E40AF;
+    --bg: #F8FAFC;
+    --text: #1E293B;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    font-style: oblique;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.explore-hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--pale-blue);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.hero-title {
+    color: var(--deep-blue);
+    margin-bottom: 10px ;
+}
+
+.hero-icon{
+    font-size: 80px;
+    color: var(--text);
+}
