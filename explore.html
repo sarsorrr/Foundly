@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="explore.css">
+    <script src="explore.js" defer></script>
+    <title>Foundly-Explore Items-</title>
+</head>
+<body>
+    <main>
+        <section class="explore-hero">
+            <div class="hero-text">
+                <h1>Explore Items</h1>
+                <p>Search, Filter and Find what you need!!</p>
+            </div>
+            <i class="fa-solid fa-magnifying-glass-location hero-icon"></i>
+        </section>
+
+
+
+        <section class="explore-toolbar">
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" id="searchInput" placeholder="Search for an item">
+            </div>
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Bags">Bags</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Books">Books</option>
+                <option value="IDs">IDs</option>
+            </select>
+
+            <select id="statusFilter">
+                <option value="all">All Status</option>
+                <option value="Lost">Lost Items</option>
+                <option value="Found">Found Items</option>
+            </select>
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Search
+            </button>
+
+        </section>
+
+
+        <div id="itemContainer" class="item-grid">
+
+            <div class="item-card">
+
+                <div class="item-image">
+
+                    <img src="tote-bag.jpg" alt="Tote Bag">
+                    <span class="badge found">Found</span>
+                </div>
+                
+
+                <div class="card-body">
+                    <h3>Tote Bag</h3>
+                    <p> <i class="fa-solid fa-location-dot"></i> FCDS-307</p>
+                    <p> <i class="fa-solid fa-calendar-days"></i> 27 Nov 2026</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="pagination" class="pagination"></div>
+        <button id="reportBtn">
+            <i class="fa-solid fa-circle-plus"></i>
+            Report an item
+        </button>
+
+
+    </main>
+</body>
+</html>
